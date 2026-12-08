@@ -1,0 +1,14 @@
+[project]
+name = 'dedupe-cli'
+version = '0.1.0'
+description = 'Find duplicate files by size and SHA-256 digest.'
+authors = [{ name = 'Tobias Visser' }]
+requires-python = '>=3.10'
+license = { text = 'MIT' }
+
+[project.scripts]
+dedupe = 'dedupe.__main__:main'
+
+[tool.setuptools.packages.find]
+where = ['.']
+include = ['dedupe*']
